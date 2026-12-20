@@ -4,7 +4,7 @@
 <h3 align="center">Computer Science Student at the University of Central Florida</h3>
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=rxsch&label=Profile%20views&color=0e75b6&style=flat" alt="rxsch" />
+  <img src="https://komarev.com/ghpvc/?username=rangosch&label=Profile%20views&color=0e75b6&style=flat" alt="rangosch" />
 <a href="https://github.com/rangosch/rangosch/blob/main/Daniel_Rangosch_Resume.pdf">
   <img src="https://img.shields.io/badge/Resume-View_PDF-0e75b6?style=flat" alt="View Resume" />
 </a>
@@ -18,13 +18,13 @@
 
 ## Featured Projects
 
-- **[ParkMark](https://github.com/Rxsch/ParkMark)** — Native Android parking management application built with Java, SQLite, and Google Maps.
+- **[ParkMark](https://github.com/rangosch/ParkMark)** — Native Android parking management application built with Java, SQLite, and Google Maps.
 
 - **[EchoSystem](https://github.com/agus-marmor/EchoSystem)** — Collaborative full-stack application with a React Native and TypeScript mobile client.
 
-- **[FOG](https://github.com/Rxsch/FOG)** — First-person psychological horror game developed with Unity and C#.
+- **[FOG](https://github.com/rangosch/FOG)** — First-person psychological horror game developed with Unity and C#.
 
-- **[Portfolio](https://github.com/Rxsch/MyFirstPortfolio)** — Personal developer portfolio website.
+- **[Portfolio](https://github.com/rangosch/MyFirstPortfolio)** — Personal developer portfolio website.
 
 ## Languages
 
@@ -53,6 +53,6 @@
 <!-- Snake -->
 <div align="center">
 
-  ![snake gif](https://github.com/Rxsch/Rxsch/blob/output/github-snake-dark.svg)
+  ![snake gif](https://github.com/rangosch/rangosch/blob/output/github-snake-dark.svg)
 
 </div>
